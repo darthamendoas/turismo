@@ -22,28 +22,37 @@
             </nav>
         </header>
         <main>
-            <h2>Nesse site está indicado o melhor destino turístico em cada região do Brasil</h2>
+            <h2>Nesse site está indicado o melhor destino turístico em cada região do Brasil,no final de cada texto terá um butão de like para curtir seus destinos favoritos.</h2>
         </main>
         <section id="sul">
             <img src="images/sul.jpeg" height="400" width="600">
             <h3>Na região sul o melhor destino são as cataratas do iguaçu,no Paraná,um conjunto de cachoeiras lindas que ficam na fronteira entre o Brasil e a Argentina.Esse ponto turístico é conhecido pela sua beleza e clima agradavel.Um hotel barato custa 250 reais de diária.</h3>
+            <button class="like">🤍</button>
         </section>
         <section id="sudeste">
             <img src="images/sudeste.jpg" height="400" width="600">
             <h3>Já na região sudeste o destino de viagem mais interessante é a floresta da tijuca,que contem lindas paisagens da exuberante mata atlântica no Rio de janeiro.Um hotel barato custa ao redor de 100 reais por dia.</h3>
+            <button class="like">🤍</button>
         </section>
         <section id="centro_oeste">
             <img src="images/centro_oeste.jpg" height="400" width="600">
             <h3>No centro oeste,o melhor ponto turistico é a chapada dos veadeiros,uma região de cachoeiras lindas com águas cristalinas e uma linda visão do cerrado.Um hotel custa em torno de 70 reais por dia e é recomendado se alugar um carro,que pode custar entre 100 e 150 reais a diária.</h3>
+            <button class="like">🤍</button>
         </section>
         <section id="nordeste">
             <img src="images/nordeste.jpg" height="400" width="600">
             <h3>Na região nordeste,os lençóis maranhenses se destacam por serem bonitos e divertidos,eles são um conjunto de dunas com piscinas de água salgada.Um  hotel em São luis custa em torno de 60 reais por dia.</h3>
+            <button class="like">🤍</button>
         </section>
         <section id="norte">
             <img src="images/norte.jpg" height="400" width="600">
             <h3>Para finalizar,temos o encontro das água no norte,um lindo trecho do rio amazônas com uma incrivel biodiversidade.Existem varios tours que saiem de manaus e exploram essa parte da floresta.Um hotel em manaus custa mais ou menos 180 reais.</h3>
+            <button class="like">🤍</button>
         </section>
+        <script>
+            document.querySelectorAll('.like').forEach(btn=>btn.onclick=()=>{btn.classList.toggle('active');btn.innerText=btn.classList.contains('active')?'❤️':'🤍';});
+        </script>
+    </body>
     <footer>
         <p>&copy; 2026 - Todos os direitos reservados.</p>
     </footer>
